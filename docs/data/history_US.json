@@ -2298,10 +2298,6 @@
   "title": "A.D.U",
   "snapshots": [
    {
-    "date": "2026-07-30",
-    "subs": 3370
-   },
-   {
     "date": "2026-08-01",
     "subs": 3400
    },
@@ -2416,6 +2412,10 @@
    {
     "date": "2026-12-05",
     "subs": 5970
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6080
    }
   ]
  },
@@ -9998,6 +9998,10 @@
    {
     "date": "2026-07-14",
     "subs": 191
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 430
    }
   ]
  },
@@ -10299,6 +10303,10 @@
    {
     "date": "2026-09-17",
     "subs": 4230
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6190
    }
   ]
  },
@@ -11186,6 +11194,10 @@
    {
     "date": "2026-10-27",
     "subs": 3870
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5900
    }
   ]
  },
@@ -13536,6 +13548,10 @@
    {
     "date": "2026-11-19",
     "subs": 7870
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 9910
    }
   ]
  },
@@ -16765,6 +16781,10 @@
    {
     "date": "2026-07-18",
     "subs": 6140
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7640
    }
   ]
  },
@@ -25819,6 +25839,10 @@
    {
     "date": "2026-11-28",
     "subs": 3870
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3950
    }
   ]
  },
@@ -27773,6 +27797,10 @@
    {
     "date": "2026-08-04",
     "subs": 4400
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4730
    }
   ]
  },
@@ -32880,6 +32908,10 @@
    {
     "date": "2026-08-01",
     "subs": 5230
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7890
    }
   ]
  },
@@ -43034,6 +43066,10 @@
    {
     "date": "2026-12-03",
     "subs": 7770
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8920
    }
   ]
  },
@@ -44957,6 +44993,10 @@
    {
     "date": "2026-11-05",
     "subs": 6850
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7170
    }
   ]
  },
@@ -46090,6 +46130,10 @@
    {
     "date": "2026-12-03",
     "subs": 4970
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5070
    }
   ]
  },
@@ -55068,6 +55112,10 @@
    {
     "date": "2026-08-15",
     "subs": 266
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5790
    }
   ]
  },
@@ -55614,6 +55662,10 @@
    {
     "date": "2026-11-28",
     "subs": 238
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 294
    }
   ]
  },
@@ -56984,6 +57036,10 @@
    {
     "date": "2026-12-03",
     "subs": 6610
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7470
    }
   ]
  },
@@ -58341,6 +58397,10 @@
    {
     "date": "2026-11-17",
     "subs": 7070
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8270
    }
   ]
  },
@@ -61803,6 +61863,10 @@
    {
     "date": "2026-11-21",
     "subs": 1450
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7200
    }
   ]
  },
@@ -69194,6 +69258,10 @@
    {
     "date": "2026-11-12",
     "subs": 7350
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8800
    }
   ]
  },
@@ -71202,6 +71270,10 @@
    {
     "date": "2026-10-24",
     "subs": 897
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1170
    }
   ]
  },
@@ -71840,6 +71912,10 @@
    {
     "date": "2026-08-29",
     "subs": 6270
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7540
    }
   ]
  },
@@ -75225,6 +75301,10 @@
    {
     "date": "2026-11-10",
     "subs": 2550
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3390
    }
   ]
  },
@@ -77014,6 +77094,10 @@
    {
     "date": "2026-09-01",
     "subs": 7130
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7650
    }
   ]
  },
@@ -93425,6 +93509,10 @@
    {
     "date": "2026-12-01",
     "subs": 3950
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4640
    }
   ]
  },
@@ -100792,6 +100880,10 @@
    {
     "date": "2026-09-19",
     "subs": 211
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8130
    }
   ]
  },
@@ -105198,6 +105290,10 @@
    {
     "date": "2026-09-24",
     "subs": 168
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1690
    }
   ]
  },
@@ -106203,6 +106299,10 @@
    {
     "date": "2026-12-03",
     "subs": 146
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1510
    }
   ]
  },
@@ -107442,6 +107542,10 @@
    {
     "date": "2026-11-14",
     "subs": 785
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1240
    }
   ]
  },
@@ -107525,6 +107629,10 @@
    {
     "date": "2026-11-28",
     "subs": 211
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 239
    }
   ]
  },
@@ -110206,6 +110314,10 @@
    {
     "date": "2026-10-01",
     "subs": 3920
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7540
    }
   ]
  },
@@ -112611,11 +112723,15 @@
   ]
  },
  "UCQHJREbQZGnyLKjbpbk_MnA": {
-  "title": "fit - Sanjay ",
+  "title": "SANJAY CALISTHENICS ",
   "snapshots": [
    {
     "date": "2026-10-01",
     "subs": 1150
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1490
    }
   ]
  },
@@ -116364,6 +116480,10 @@
    {
     "date": "2026-10-24",
     "subs": 3410
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5140
    }
   ]
  },
@@ -121504,6 +121624,10 @@
    {
     "date": "2026-12-05",
     "subs": 1900
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2560
    }
   ]
  },
@@ -121822,11 +121946,15 @@
   ]
  },
  "UCXLQ4lW2e8q9MydxvL9orWg": {
-  "title": "Aditya Grower",
+  "title": "Aditya Grower Principles",
   "snapshots": [
    {
     "date": "2026-10-08",
     "subs": 237
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4190
    }
   ]
  },
@@ -130419,6 +130547,10 @@
    {
     "date": "2026-12-05",
     "subs": 7790
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8240
    }
   ]
  },
@@ -134429,6 +134561,10 @@
    {
     "date": "2026-10-29",
     "subs": 8000
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 9070
    }
   ]
  },
@@ -137543,6 +137679,10 @@
    {
     "date": "2026-10-24",
     "subs": 863
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4040
    }
   ]
  },
@@ -137573,6 +137713,10 @@
    {
     "date": "2026-11-21",
     "subs": 1570
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2330
    }
   ]
  },
@@ -138104,6 +138248,10 @@
    {
     "date": "2026-12-01",
     "subs": 3420
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3500
    }
   ]
  },
@@ -140554,6 +140702,10 @@
    {
     "date": "2026-10-27",
     "subs": 7600
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 9340
    }
   ]
  },
@@ -151191,6 +151343,10 @@
    {
     "date": "2026-11-05",
     "subs": 883
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6310
    }
   ]
  },
@@ -151404,6 +151560,10 @@
    {
     "date": "2026-12-05",
     "subs": 4180
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4350
    }
   ]
  },
@@ -154256,6 +154416,10 @@
    {
     "date": "2026-12-05",
     "subs": 2780
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4510
    }
   ]
  },
@@ -155247,6 +155411,10 @@
    {
     "date": "2026-12-05",
     "subs": 6260
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6570
    }
   ]
  },
@@ -155425,6 +155593,10 @@
    {
     "date": "2026-11-12",
     "subs": 3740
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5780
    }
   ]
  },
@@ -155524,6 +155696,10 @@
    {
     "date": "2026-11-07",
     "subs": 5130
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7930
    }
   ]
  },
@@ -157224,6 +157400,10 @@
    {
     "date": "2026-12-01",
     "subs": 1370
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1790
    }
   ]
  },
@@ -158823,6 +159003,10 @@
    {
     "date": "2026-11-10",
     "subs": 771
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1090
    }
   ]
  },
@@ -159694,6 +159878,10 @@
    {
     "date": "2026-12-05",
     "subs": 5270
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5930
    }
   ]
  },
@@ -160795,6 +160983,10 @@
    {
     "date": "2026-11-12",
     "subs": 4080
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6960
    }
   ]
  },
@@ -161283,6 +161475,10 @@
    {
     "date": "2026-12-05",
     "subs": 264
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 297
    }
   ]
  },
@@ -161713,6 +161909,10 @@
    {
     "date": "2026-11-14",
     "subs": 97
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 382
    }
   ]
  },
@@ -162298,6 +162498,10 @@
    {
     "date": "2026-12-05",
     "subs": 865
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 973
    }
   ]
  },
@@ -162374,6 +162578,10 @@
    {
     "date": "2026-11-14",
     "subs": 4740
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6770
    }
   ]
  },
@@ -164155,6 +164363,10 @@
    {
     "date": "2026-12-05",
     "subs": 6180
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8310
    }
   ]
  },
@@ -164464,6 +164676,10 @@
    {
     "date": "2026-11-17",
     "subs": 3730
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4850
    }
   ]
  },
@@ -164700,6 +164916,10 @@
    {
     "date": "2026-11-17",
     "subs": 650
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3000
    }
   ]
  },
@@ -164739,6 +164959,10 @@
    {
     "date": "2026-11-24",
     "subs": 697
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1310
    }
   ]
  },
@@ -164911,6 +165135,10 @@
    {
     "date": "2026-11-17",
     "subs": 927
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2330
    }
   ]
  },
@@ -165785,6 +166013,10 @@
    {
     "date": "2026-11-17",
     "subs": 264
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 433
    }
   ]
  },
@@ -165896,6 +166128,10 @@
    {
     "date": "2026-11-26",
     "subs": 6220
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8160
    }
   ]
  },
@@ -166001,6 +166237,10 @@
    {
     "date": "2026-12-03",
     "subs": 5260
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6140
    }
   ]
  },
@@ -166163,6 +166403,10 @@
    {
     "date": "2026-12-03",
     "subs": 351
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1030
    }
   ]
  },
@@ -166198,6 +166442,10 @@
    {
     "date": "2026-12-05",
     "subs": 5170
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5550
    }
   ]
  },
@@ -168437,6 +168685,10 @@
    {
     "date": "2026-12-03",
     "subs": 5770
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7500
    }
   ]
  },
@@ -168656,6 +168908,10 @@
    {
     "date": "2026-12-05",
     "subs": 311
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 652
    }
   ]
  },
@@ -168962,6 +169218,10 @@
    {
     "date": "2026-12-05",
     "subs": 7840
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 9400
    }
   ]
  },
@@ -169337,6 +169597,10 @@
    {
     "date": "2026-12-05",
     "subs": 6370
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7810
    }
   ]
  },
@@ -169893,6 +170157,10 @@
    {
     "date": "2026-11-28",
     "subs": 3520
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4540
    }
   ]
  },
@@ -169954,6 +170222,10 @@
    {
     "date": "2026-12-01",
     "subs": 3420
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3940
    }
   ]
  },
@@ -169993,6 +170265,10 @@
    {
     "date": "2026-12-05",
     "subs": 5320
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5460
    }
   ]
  },
@@ -170766,6 +171042,10 @@
    {
     "date": "2026-12-01",
     "subs": 5080
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6490
    }
   ]
  },
@@ -170945,6 +171225,10 @@
    {
     "date": "2026-12-05",
     "subs": 3040
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3500
    }
   ]
  },
@@ -172063,6 +172347,10 @@
    {
     "date": "2026-11-21",
     "subs": 3880
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5030
    }
   ]
  },
@@ -172511,6 +172799,10 @@
    {
     "date": "2026-11-24",
     "subs": 5510
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6000
    }
   ]
  },
@@ -172577,6 +172869,10 @@
    {
     "date": "2026-12-03",
     "subs": 4900
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4950
    }
   ]
  },
@@ -173448,6 +173744,10 @@
    {
     "date": "2026-11-24",
     "subs": 189
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 379
    }
   ]
  },
@@ -175194,6 +175494,10 @@
    {
     "date": "2026-12-05",
     "subs": 247
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 248
    }
   ]
  },
@@ -175492,6 +175796,10 @@
    {
     "date": "2026-12-05",
     "subs": 3680
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3990
    }
   ]
  },
@@ -175653,6 +175961,10 @@
    {
     "date": "2026-11-24",
     "subs": 2080
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6920
    }
   ]
  },
@@ -175890,6 +176202,10 @@
    {
     "date": "2026-11-24",
     "subs": 1340
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2310
    }
   ]
  },
@@ -176339,6 +176655,10 @@
    {
     "date": "2026-12-05",
     "subs": 664
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 832
    }
   ]
  },
@@ -176935,6 +177255,10 @@
    {
     "date": "2026-12-05",
     "subs": 2770
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3400
    }
   ]
  },
@@ -177129,6 +177453,10 @@
    {
     "date": "2026-11-26",
     "subs": 544
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1150
    }
   ]
  },
@@ -177204,6 +177532,10 @@
    {
     "date": "2026-12-01",
     "subs": 688
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1290
    }
   ]
  },
@@ -178143,6 +178475,10 @@
    {
     "date": "2026-12-05",
     "subs": 353
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 350
    }
   ]
  },
@@ -178299,6 +178635,10 @@
    {
     "date": "2026-12-03",
     "subs": 71
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 312
    }
   ]
  },
@@ -178719,6 +179059,10 @@
    {
     "date": "2026-11-26",
     "subs": 666
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1330
    }
   ]
  },
@@ -179081,6 +179425,10 @@
    {
     "date": "2026-12-05",
     "subs": 486
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 786
    }
   ]
  },
@@ -179357,6 +179705,10 @@
    {
     "date": "2026-12-01",
     "subs": 768
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 844
    }
   ]
  },
@@ -179948,6 +180300,10 @@
    {
     "date": "2026-12-05",
     "subs": 1780
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2270
    }
   ]
  },
@@ -180064,6 +180420,10 @@
    {
     "date": "2026-12-05",
     "subs": 501
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 726
    }
   ]
  },
@@ -180172,6 +180532,10 @@
    {
     "date": "2026-11-28",
     "subs": 1230
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2850
    }
   ]
  },
@@ -182064,6 +182428,10 @@
    {
     "date": "2026-12-05",
     "subs": 6960
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7730
    }
   ]
  },
@@ -182504,6 +182872,10 @@
    {
     "date": "2026-12-01",
     "subs": 18
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 331
    }
   ]
  },
@@ -182657,6 +183029,10 @@
    {
     "date": "2026-12-01",
     "subs": 2210
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 3200
    }
   ]
  },
@@ -182867,6 +183243,10 @@
    {
     "date": "2026-12-03",
     "subs": 729
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 975
    }
   ]
  },
@@ -182974,6 +183354,10 @@
    {
     "date": "2026-12-03",
     "subs": 1920
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5020
    }
   ]
  },
@@ -182996,6 +183380,10 @@
    {
     "date": "2026-12-03",
     "subs": 7550
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8540
    }
   ]
  },
@@ -183095,6 +183483,10 @@
    {
     "date": "2026-12-01",
     "subs": 546
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1450
    }
   ]
  },
@@ -183336,6 +183728,10 @@
    {
     "date": "2026-12-05",
     "subs": 436
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1040
    }
   ]
  },
@@ -183965,6 +184361,10 @@
    {
     "date": "2026-12-05",
     "subs": 3230
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 9950
    }
   ]
  },
@@ -184000,6 +184400,10 @@
    {
     "date": "2026-12-05",
     "subs": 8290
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8890
    }
   ]
  },
@@ -184026,6 +184430,10 @@
    {
     "date": "2026-12-05",
     "subs": 1940
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2200
    }
   ]
  },
@@ -184305,6 +184713,10 @@
    {
     "date": "2026-12-01",
     "subs": 722
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1940
    }
   ]
  },
@@ -184475,6 +184887,10 @@
    {
     "date": "2026-12-03",
     "subs": 1610
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2050
    }
   ]
  },
@@ -184604,6 +185020,10 @@
    {
     "date": "2026-12-03",
     "subs": 3450
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4710
    }
   ]
  },
@@ -184886,6 +185306,10 @@
    {
     "date": "2026-12-05",
     "subs": 981
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1150
    }
   ]
  },
@@ -185007,6 +185431,10 @@
    {
     "date": "2026-12-01",
     "subs": 3370
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5280
    }
   ]
  },
@@ -185061,6 +185489,10 @@
    {
     "date": "2026-12-01",
     "subs": 1310
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2910
    }
   ]
  },
@@ -185312,6 +185744,10 @@
    {
     "date": "2026-12-01",
     "subs": 7300
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8270
    }
   ]
  },
@@ -185871,6 +186307,10 @@
    {
     "date": "2026-12-05",
     "subs": 760
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 953
    }
   ]
  },
@@ -185961,6 +186401,10 @@
    {
     "date": "2026-12-03",
     "subs": 10
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 16
    }
   ]
  },
@@ -186163,6 +186607,10 @@
    {
     "date": "2026-12-03",
     "subs": 87
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 107
    }
   ]
  },
@@ -186176,6 +186624,10 @@
    {
     "date": "2026-12-05",
     "subs": 5620
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7770
    }
   ]
  },
@@ -186185,6 +186637,10 @@
    {
     "date": "2026-12-03",
     "subs": 1900
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 4490
    }
   ]
  },
@@ -186207,6 +186663,10 @@
    {
     "date": "2026-12-05",
     "subs": 3050
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6120
    }
   ]
  },
@@ -186274,6 +186734,10 @@
    {
     "date": "2026-12-05",
     "subs": 3300
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6040
    }
   ]
  },
@@ -186328,6 +186792,10 @@
    {
     "date": "2026-12-03",
     "subs": 412
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 562
    }
   ]
  },
@@ -186787,6 +187255,10 @@
    {
     "date": "2026-12-03",
     "subs": 5070
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5280
    }
   ]
  },
@@ -186908,6 +187380,10 @@
    {
     "date": "2026-12-03",
     "subs": 69
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 109
    }
   ]
  },
@@ -187644,6 +188120,10 @@
    {
     "date": "2026-12-03",
     "subs": 6220
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 9180
    }
   ]
  },
@@ -187653,6 +188133,10 @@
    {
     "date": "2026-12-03",
     "subs": 457
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1030
    }
   ]
  },
@@ -188854,6 +189338,10 @@
    {
     "date": "2026-12-05",
     "subs": 90
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 444
    }
   ]
  },
@@ -189079,6 +189567,10 @@
    {
     "date": "2026-12-05",
     "subs": 6780
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 8460
    }
   ]
  },
@@ -189160,6 +189652,10 @@
    {
     "date": "2026-12-05",
     "subs": 9100
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 9670
    }
   ]
  },
@@ -189178,6 +189674,10 @@
    {
     "date": "2026-12-05",
     "subs": 520
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2750
    }
   ]
  },
@@ -189250,6 +189750,10 @@
    {
     "date": "2026-12-05",
     "subs": 2890
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 5780
    }
   ]
  },
@@ -189304,6 +189808,10 @@
    {
     "date": "2026-12-05",
     "subs": 346
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 410
    }
   ]
  },
@@ -189385,6 +189893,10 @@
    {
     "date": "2026-12-05",
     "subs": 1820
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1850
    }
   ]
  },
@@ -189412,6 +189924,10 @@
    {
     "date": "2026-12-05",
     "subs": 340
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 952
    }
   ]
  },
@@ -189700,6 +190216,10 @@
    {
     "date": "2026-12-05",
     "subs": 1590
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2540
    }
   ]
  },
@@ -189943,6 +190463,10 @@
    {
     "date": "2026-12-05",
     "subs": 7290
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7370
    }
   ]
  },
@@ -190087,6 +190611,10 @@
    {
     "date": "2026-12-05",
     "subs": 598
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 1130
    }
   ]
  },
@@ -190420,6 +190948,10 @@
    {
     "date": "2026-12-05",
     "subs": 20
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 88
    }
   ]
  },
@@ -190825,6 +191357,10 @@
    {
     "date": "2026-12-05",
     "subs": 1720
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 2370
    }
   ]
  },
@@ -191113,6 +191649,10 @@
    {
     "date": "2026-12-05",
     "subs": 84
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 199
    }
   ]
  },
@@ -191608,6 +192148,10 @@
    {
     "date": "2026-12-05",
     "subs": 6100
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 7690
    }
   ]
  },
@@ -191716,6 +192260,10 @@
    {
     "date": "2026-12-05",
     "subs": 5160
+   },
+   {
+    "date": "2026-12-08",
+    "subs": 6100
    }
   ]
  },
@@ -191833,6 +192381,3399 @@
    {
     "date": "2026-12-05",
     "subs": 1900
+   }
+  ]
+ },
+ "UCyWmoYyNzbRIlwXELgThaBw": {
+  "title": "Wealth Illustrated",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4
+   }
+  ]
+ },
+ "UC20TydrBkIVs1PMdgGiTFMw": {
+  "title": "Unfold the Why Stories",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 10
+   }
+  ]
+ },
+ "UCFYITz-ONP9J8OTutnHXX1w": {
+  "title": "Better Business Stories",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 29
+   }
+  ]
+ },
+ "UC3l4L-ecIBtbgpirlnbSXww": {
+  "title": "Khamisi",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4790
+   }
+  ]
+ },
+ "UCGcd8Pe635i-Xgc5Usncrew": {
+  "title": "露比爸Ruby daddy",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6960
+   }
+  ]
+ },
+ "UClS2u7dxsyDfsgFHVi2-W-g": {
+  "title": "Adv Mansi Rathore",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 760
+   }
+  ]
+ },
+ "UCFCac7JYCBysWDLhX6eFILg": {
+  "title": "Finance Talks",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8
+   }
+  ]
+ },
+ "UCU5vDhQmSs3ptMGLgRyPAxQ": {
+  "title": "Go Wealth",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 10
+   }
+  ]
+ },
+ "UC9t_bs3LdkV_jGCi_B2Sg6g": {
+  "title": "PIXORA WORLD",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 25
+   }
+  ]
+ },
+ "UCiwg2w05PHAhcWv_oCMNQrA": {
+  "title": "Viral Clips | Powerful Inspiration",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 236
+   }
+  ]
+ },
+ "UC023w4EQvxWkhT32Hu2dvGQ": {
+  "title": "Next Domino",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 150
+   }
+  ]
+ },
+ "UC7si52zhXfldXCJyhFWgUOQ": {
+  "title": "TaleTrails",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 620
+   }
+  ]
+ },
+ "UCNLvdi8xQSXiz3n-9KXjboA": {
+  "title": "VionTale",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 14
+   }
+  ]
+ },
+ "UCVeFaUw34IXmkR1wG66KzTA": {
+  "title": "The Big Brand Show",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4600
+   }
+  ]
+ },
+ "UCzRir0L3rSbvWTq4DfrZdpg": {
+  "title": "Das",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 371
+   }
+  ]
+ },
+ "UCID-e67-Sc1nBAW7pzGP3ew": {
+  "title": "All About Finance",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 90
+   }
+  ]
+ },
+ "UCunpSOYAhVYaIopKB1staZw": {
+  "title": "MONEY TALES",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 246
+   }
+  ]
+ },
+ "UCM9DbcaT3XUQ4A7Geu41B4Q": {
+  "title": "Hungry Investor",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4030
+   }
+  ]
+ },
+ "UCUK9tZF6e2v3st0t0LajFEg": {
+  "title": "ING",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5580
+   }
+  ]
+ },
+ "UCAEpLuwmKz92BPqmOUdr-dQ": {
+  "title": "BizTalk",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 17
+   }
+  ]
+ },
+ "UCGPaaDd0vhKxakIbhyfKpPA": {
+  "title": "Kanishk Bangia",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 256
+   }
+  ]
+ },
+ "UCFK4bSv0-biZT7lNSL98DWQ": {
+  "title": "Alex & Money",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7
+   }
+  ]
+ },
+ "UCTzc1Y8TPlMStLFfgqS0W0w": {
+  "title": "Dark wallet ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 19
+   }
+  ]
+ },
+ "UCfaBnPlZ0qi96reRniVrSIw": {
+  "title": "Learn'Ed",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9780
+   }
+  ]
+ },
+ "UCSJOdhGLp3CsKKrDoMixU3w": {
+  "title": "SharkClips",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 18
+   }
+  ]
+ },
+ "UCtsO8LM0QWQbDz9ISL7zHrA": {
+  "title": "Prashant Guruwani",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 819
+   }
+  ]
+ },
+ "UCWslHwFiyQun92tZVDUFTzw": {
+  "title": "Poly Schemes",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 134
+   }
+  ]
+ },
+ "UCJDolpNZf1BFJbjpBFAug5A": {
+  "title": "DHANDONOMICS",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 17
+   }
+  ]
+ },
+ "UClwRL1nQPtSp5ULZCSoZ-_A": {
+  "title": "Volatility ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 18
+   }
+  ]
+ },
+ "UCTyVkes3OxQkyUk0Ex0LbdA": {
+  "title": "Mainur's Law ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 56
+   }
+  ]
+ },
+ "UCorSNXw5SXsnoqZiIXFVkHQ": {
+  "title": "9 to Rich",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2030
+   }
+  ]
+ },
+ "UCCRIo56jXtDUvLo79HgLq8Q": {
+  "title": "Finance habits ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 12
+   }
+  ]
+ },
+ "UCQLa7_ziBkglSGb9divCodw": {
+  "title": "Boring Millions",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 65
+   }
+  ]
+ },
+ "UCBVktqwYn8w5hC5Sk4socyA": {
+  "title": "Odd Theory",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 10
+   }
+  ]
+ },
+ "UCoOMz4Kb76FSU40iES6UDrg": {
+  "title": "99TV Stock Market",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2080
+   }
+  ]
+ },
+ "UCISkoNlHEOizWPmBph5FICg": {
+  "title": "Quiet Grace Stories",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2420
+   }
+  ]
+ },
+ "UCoM_XSx1hTmmvQTLq-p4_jQ": {
+  "title": "BlockRant",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 166
+   }
+  ]
+ },
+ "UCG9UuFEkdoNdA0-uaNXkRzQ": {
+  "title": "SEHAT",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 977
+   }
+  ]
+ },
+ "UCYri4LkR1feNrIrmQjhyxDw": {
+  "title": "Михаил Звягин",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1080
+   }
+  ]
+ },
+ "UCD9vpzGslQ7Kd_S1owz56gg": {
+  "title": "fitmova",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4330
+   }
+  ]
+ },
+ "UCsKXsRJ1H_ZKGlvGPewa9Lg": {
+  "title": "Fit Talk",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 223
+   }
+  ]
+ },
+ "UC6oGB-2fNTOtZloL6dF1q2w": {
+  "title": "Huongiu HomeWorkout",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1440
+   }
+  ]
+ },
+ "UCdlPjO_15ax0TVx49TLKvaQ": {
+  "title": "KJK Update news 14",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1930
+   }
+  ]
+ },
+ "UCuUEq2PX8ZJlHmpSOsb2SdA": {
+  "title": "dyt.esracolak",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1710
+   }
+  ]
+ },
+ "UCIZI4rabmwzB1n61LN8fHYA": {
+  "title": "IDFF Instituto Dominicano De Fisioterapia Y Fitness",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9320
+   }
+  ]
+ },
+ "UCJ74ERyoTugz_2EV0fwC7Ow": {
+  "title": "Roshani Rai",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9300
+   }
+  ]
+ },
+ "UCGBZvAk4Sr59NdGyUCf9n4A": {
+  "title": "Julián Juega gamer",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 717
+   }
+  ]
+ },
+ "UCPZuso3Cnf8hhr4JI2i0gpA": {
+  "title": "Anshu Rani",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7900
+   }
+  ]
+ },
+ "UCcGv1pM9cliFVc52MAnQ_Ng": {
+  "title": "ASPIRE WITH GM",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1210
+   }
+  ]
+ },
+ "UCFYmLenbRujV1YzE_g6H_MQ": {
+  "title": "Scene Kya Haai",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5620
+   }
+  ]
+ },
+ "UCj7IqqXepJeQK4SPxmNoNoQ": {
+  "title": "Russel Lifts",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3010
+   }
+  ]
+ },
+ "UCgYCYIqb4q6iJlG5mAsRh1A": {
+  "title": "iDream Health 2.0",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1010
+   }
+  ]
+ },
+ "UCba8MHTQ_ljzxYxiR8CqpXg": {
+  "title": "Mdrahil111",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1580
+   }
+  ]
+ },
+ "UCRDHxK4TTiyfp13b8lyq-4A": {
+  "title": "Pal Sahav Up Wala",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 554
+   }
+  ]
+ },
+ "UC3ajudfMHJRMJZ_6M9bG5eQ": {
+  "title": "twomealgirl",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7880
+   }
+  ]
+ },
+ "UCY-ixUaMXJWTkgFnec1CipA": {
+  "title": "Germaine",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3740
+   }
+  ]
+ },
+ "UC8qQSv5OCgMSYycnj6Boytw": {
+  "title": "ManaHealthChannel",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 660
+   }
+  ]
+ },
+ "UCYNw8VGW2gim2FL5jGLqkRA": {
+  "title": "Familt to Fun",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7700
+   }
+  ]
+ },
+ "UCzmmu1yxe7nArf6o1CzGwWg": {
+  "title": "Ryan Webster",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1320
+   }
+  ]
+ },
+ "UC8o1GENDbM800rjgeWp5W8Q": {
+  "title": "HIỂU ĐÚNG SỐNG KHỎE",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1820
+   }
+  ]
+ },
+ "UCEaOWFEeARC0dayUmsANytA": {
+  "title": "Wartex",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6010
+   }
+  ]
+ },
+ "UCAN6N7YvzgdViyNJQMO_suw": {
+  "title": "Sigma Tasnim",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2210
+   }
+  ]
+ },
+ "UC-okMYm4ahjX6a80W3nWX3Q": {
+  "title": "Dr Ayesha Mbbs Fans",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2230
+   }
+  ]
+ },
+ "UCXIvILhxY-ytscehtJ9_9pg": {
+  "title": "TELUGU FACTS & MYSTERIES",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1520
+   }
+  ]
+ },
+ "UClwHNKfzOE3p7C7dEfhj6GQ": {
+  "title": "Viktoriia.Motion",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 745
+   }
+  ]
+ },
+ "UCmawBd0qQ_0cxDC_7tIc0NQ": {
+  "title": "Dr Harsh Diabetes Guide",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5670
+   }
+  ]
+ },
+ "UClGG-cbU1CqWvGM8ebryv5g": {
+  "title": "Vansh Kumar",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1210
+   }
+  ]
+ },
+ "UCL9_ncJkwhT2Bm9D6h0O9Rw": {
+  "title": "Dr Gowthami",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6460
+   }
+  ]
+ },
+ "UC5jSAuLgFnpdGETEBQ8xxfg": {
+  "title": "Alexdenra Fitness",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1400
+   }
+  ]
+ },
+ "UCvxjjfOOlKaSADh-KK72Tww": {
+  "title": "Stu Sain",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8640
+   }
+  ]
+ },
+ "UCF8YX-z3aGOYthva6q742wA": {
+  "title": "Ages Unmade",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 340
+   }
+  ]
+ },
+ "UCDq-1tgTX12zAzdNj7LdTzA": {
+  "title": "Historix Cyma",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 895
+   }
+  ]
+ },
+ "UC-N0THr77sdD9_81J5Yslrg": {
+  "title": "ZEUSXM10",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 845
+   }
+  ]
+ },
+ "UCPRFt3K6cJlBAXDfWbOeh0g": {
+  "title": "Bad Ideas, Great History",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4440
+   }
+  ]
+ },
+ "UC-Gbc4m33HWD-mqxZVShtSA": {
+  "title": "KODAI",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9670
+   }
+  ]
+ },
+ "UCeVuEes5jFGs_NTXPXCAYxQ": {
+  "title": "Harsh Explains Official",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6330
+   }
+  ]
+ },
+ "UCivL9xYWc9w0Dq2FjMdvvMQ": {
+  "title": "Hoo Knows",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 93
+   }
+  ]
+ },
+ "UCjwgPMWRSWHvX0rRXEeqNaA": {
+  "title": "El Sumario de la Historia",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3540
+   }
+  ]
+ },
+ "UCdUo0Z0dXXJefRdHn0h5DwA": {
+  "title": "Entangled Archives",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 35
+   }
+  ]
+ },
+ "UCQO7GS5XK3C3m87DYWxMpXQ": {
+  "title": "TIME YATRA 360°",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 313
+   }
+  ]
+ },
+ "UC5-mglbiVO3jwaO0QsaoBPw": {
+  "title": "Some Stories",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3170
+   }
+  ]
+ },
+ "UCmFJfxPPdyTWK4DGkT2Agww": {
+  "title": "CricketHD",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 464
+   }
+  ]
+ },
+ "UCHoDW0eW7tB_-xZ7rsoSStA": {
+  "title": "CapybaraCoconut_Official",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1440
+   }
+  ]
+ },
+ "UCIYiEqxrCOx_62HwPD6B90g": {
+  "title": "Dust & Iron TV",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 266
+   }
+  ]
+ },
+ "UCEAzGnDWwZa34xtRuV746ag": {
+  "title": "Rome Was Built",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 283
+   }
+  ]
+ },
+ "UCwTyNlTAOcLvV89va6s0f2Q": {
+  "title": "The Blueprint Revealed",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 70
+   }
+  ]
+ },
+ "UCODKr_vTpiJ6TzWW0z26EIw": {
+  "title": "THE OLDEN HOUR",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 750
+   }
+  ]
+ },
+ "UCAPiBBn-smrymhSqwNroplw": {
+  "title": "Iron War Record",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 445
+   }
+  ]
+ },
+ "UCfhKSEPYHcNdHk_m7Dwr80w": {
+  "title": "Kaybolan Gerçekler",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3170
+   }
+  ]
+ },
+ "UCKNVAIHdEXq2Ve4kjOpgZMg": {
+  "title": "USA Unlocked",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1500
+   }
+  ]
+ },
+ "UC6Jhq4YNe5oTTmB4MJGzbVg": {
+  "title": "Memories of WWII",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 31
+   }
+  ]
+ },
+ "UC4n1a5FMKFq1EhO5mYoR3yA": {
+  "title": "За поворотом истории",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2940
+   }
+  ]
+ },
+ "UC9yBKXIuCze7rkT0MW69Csg": {
+  "title": "Silent Ridge",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 281
+   }
+  ]
+ },
+ "UCVVCD1bpThFgYOL0bxoT7FA": {
+  "title": "StoryX Studio AI",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 308
+   }
+  ]
+ },
+ "UCS_SDs_CE5-Z2cJjiasP1Cw": {
+  "title": "Crazy Knowledge",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6220
+   }
+  ]
+ },
+ "UC_sNlF9GXJPR68CkuyFoT-A": {
+  "title": "clipzydaily",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 29
+   }
+  ]
+ },
+ "UCfiidbHyFuRyQ0KFwvg2Y8Q": {
+  "title": "Khooni Drama",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5
+   }
+  ]
+ },
+ "UCRDeGnAWyDDAxHIR87lbhbw": {
+  "title": "Told ByStick",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 63
+   }
+  ]
+ },
+ "UCbREXS0N8KVOxloOYmB3S9Q": {
+  "title": "Shamshan Tales",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 432
+   }
+  ]
+ },
+ "UC3l1fYizOkGLcHLWacu3kJQ": {
+  "title": "Leo Opus",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 96
+   }
+  ]
+ },
+ "UCf99MOvK4eZdJft4YqM9Q3A": {
+  "title": "TheDarkArchive",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 17
+   }
+  ]
+ },
+ "UC0CmgvrhWx9Q9RiSYEVJ2eQ": {
+  "title": "JohnnyDoesHorror",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 130
+   }
+  ]
+ },
+ "UCqRWkO-Gr9T0h4hXEpZwQTw": {
+  "title": "Saurabh Chaudhary ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 53
+   }
+  ]
+ },
+ "UCr1zvL3vUIS2sRP4wyPfyDg": {
+  "title": "Ravi Riaan",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 76
+   }
+  ]
+ },
+ "UCTH6I7ZrAqDe8YmTj6JB3Zw": {
+  "title": "CarlVibe",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 34
+   }
+  ]
+ },
+ "UCFmhbvD1KTGx7Q84QSv5ghQ": {
+  "title": "Unforgotten",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 134
+   }
+  ]
+ },
+ "UCgsWSv312mg6OVZsYUP53qQ": {
+  "title": "Pnach Bon Katha",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 830
+   }
+  ]
+ },
+ "UC18HO0i2Pw7bhfuElw7HSPA": {
+  "title": "3:00 AM | Mysteries & Legends",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 44
+   }
+  ]
+ },
+ "UCc-58SFwOJdSOD8SyT8sciQ": {
+  "title": "Afraid Bangla",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4530
+   }
+  ]
+ },
+ "UC65YTvrFMAR8AN_CrmJH1EA": {
+  "title": "Qas Media",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 27
+   }
+  ]
+ },
+ "UC0R1LmMYvB9SK-mdPDdyz0A": {
+  "title": "NightcrawlerYT",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 23
+   }
+  ]
+ },
+ "UCWuZ5D5qXvbq6sigEjd6uQQ": {
+  "title": "Santosh",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 115
+   }
+  ]
+ },
+ "UCI9weST_QlgiST1OnaTG8Ow": {
+  "title": "second dimension ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 42
+   }
+  ]
+ },
+ "UCC4_rr_btbbmxnNbtnBftQQ": {
+  "title": "JascoNoverBlox",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4170
+   }
+  ]
+ },
+ "UCv2ndJEvgfvEFjzIpMop4_w": {
+  "title": "Roblox Twist Stories",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1100
+   }
+  ]
+ },
+ "UCWNdspSg6z7GtafzyOtlwjw": {
+  "title": "khamron Seesiy",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3690
+   }
+  ]
+ },
+ "UC9nEGue9YVET7RpzNVA-k2g": {
+  "title": "TrueTerrorFiles",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 24
+   }
+  ]
+ },
+ "UCxPMHTsSOWnA0RLGuXs2teg": {
+  "title": "Giggly Glow ASMR",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2580
+   }
+  ]
+ },
+ "UCIOg9FFtif5PYxlvTSgQuCQ": {
+  "title": "KANKAAL TOONS",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 37
+   }
+  ]
+ },
+ "UCBJ4g3Ft9USWCSNt77urD-Q": {
+  "title": "aesthetic magic by anu",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1140
+   }
+  ]
+ },
+ "UCpYFxW0cCDOvT3DhfweoH1A": {
+  "title": "TrueStud Tales",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 654
+   }
+  ]
+ },
+ "UCdLyMugXro26MVBjM9HjjmA": {
+  "title": "Horror Zone",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 18
+   }
+  ]
+ },
+ "UCnKyZuUc1oS0iJYH2iO2DXw": {
+  "title": "Esila Plays",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7230
+   }
+  ]
+ },
+ "UCGsrftKr7m5CXJl8zSuHilQ": {
+  "title": "Freya ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2600
+   }
+  ]
+ },
+ "UCRJ1bhMM31HWO-vgGb17QWQ": {
+  "title": "GHIBLI DREAM WORLD ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2100
+   }
+  ]
+ },
+ "UCyVW7omZzTzDQU9j-KJhdUQ": {
+  "title": "ToonVexa",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 91
+   }
+  ]
+ },
+ "UC0826UO2EZuYV56CHDymR8Q": {
+  "title": "Dark History Tales",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 996
+   }
+  ]
+ },
+ "UCieNrGnIWSxtsm80xHfC4xQ": {
+  "title": "Razy Clips 🧿",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 14
+   }
+  ]
+ },
+ "UCslMie4sLiabfKaeh3NobHA": {
+  "title": "VaultedHistoryTV",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 26
+   }
+  ]
+ },
+ "UCJHllgCTU28N63qpoGUH8cw": {
+  "title": "Stickmen clips",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 67
+   }
+  ]
+ },
+ "UCFaTFlQAU6QhuDc-q9wFOJw": {
+  "title": "Decoding History",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4
+   }
+  ]
+ },
+ "UCbZMe_XZpAWta3hTxBo-tLQ": {
+  "title": "You’re in a horror story",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 267
+   }
+  ]
+ },
+ "UCxWI_MN8A9JBckIsypro9Ig": {
+  "title": "Toca_Explorers",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 640
+   }
+  ]
+ },
+ "UCGjZ72A7ulaeoNLW5nTNFmA": {
+  "title": "100RB Gaming",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 213
+   }
+  ]
+ },
+ "UCeGxQMEAcckQLk1gBwdAmYA": {
+  "title": "Karan Side",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2700
+   }
+  ]
+ },
+ "UCDjwS1jIl4MN6MiYz152WMQ": {
+  "title": "69 Gaming ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 583
+   }
+  ]
+ },
+ "UC21ecw9cx-hCb_WBbyfuldQ": {
+  "title": "GAPASUTRA *ଗପସୂତ୍ର*",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 333
+   }
+  ]
+ },
+ "UCq5Io1_KN6x0WeHDwtDESKw": {
+  "title": "Bobomboclat Stories",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1180
+   }
+  ]
+ },
+ "UCMTzrkiFQtgbMDUVDo0VdVw": {
+  "title": "Yoonminnie",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7970
+   }
+  ]
+ },
+ "UCTDKZoecd96ChDb4Ip7duHQ": {
+  "title": "THE CURIOSITY LAB",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5
+   }
+  ]
+ },
+ "UCiG3qkUUrXvS4OF0QVewSrA": {
+  "title": "Andheri Kitab",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1690
+   }
+  ]
+ },
+ "UCbImP3aYhTgV-dWrNOiTzrA": {
+  "title": "Mitu's World",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 452
+   }
+  ]
+ },
+ "UCMVigL6XfKPXdX4PUt7xDyg": {
+  "title": "Horror Hight",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 108
+   }
+  ]
+ },
+ "UCB2z8XpBdq1VAXKlWTSH7jg": {
+  "title": "spire hub_05",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 11
+   }
+  ]
+ },
+ "UC6BgOX_sAeqao9hX0oUdoqQ": {
+  "title": "American State Files",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6
+   }
+  ]
+ },
+ "UCAxKLoJzBztk2ks8jUIFv2Q": {
+  "title": "LINXI",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1710
+   }
+  ]
+ },
+ "UCmElrZbP_8fqeSWkqfyxf0g": {
+  "title": "Epic Math",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 53
+   }
+  ]
+ },
+ "UCQPdxoClON8ltvILMBFkChw": {
+  "title": "TrueShortsTV",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 21
+   }
+  ]
+ },
+ "UCfFoOoE_XmnhkaUT7LC4Ygw": {
+  "title": "Mantra Unfold",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 32
+   }
+  ]
+ },
+ "UCfml8YxWcwW_DpZ6Qf7akuA": {
+  "title": "Gaming  King",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 496
+   }
+  ]
+ },
+ "UCKvHvA7fXX5_-Kc-4uNJcfg": {
+  "title": "PoleForWinners",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4910
+   }
+  ]
+ },
+ "UCY5sjCKOM7dmzQZbsMd0dWA": {
+  "title": "Southern Sting Baseball",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 395
+   }
+  ]
+ },
+ "UC3oC4fMFoNX0RbXgGpOkZRA": {
+  "title": "DadsFinalTruth",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4490
+   }
+  ]
+ },
+ "UCw3PvIFAbt2tphzU9Eqj9qg": {
+  "title": "ViralMix",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 984
+   }
+  ]
+ },
+ "UCljRZa2ANCMAv3HR0im49NA": {
+  "title": "Ghostly ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7110
+   }
+  ]
+ },
+ "UCMm7EmwBBfkZxeJKmEyqJHQ": {
+  "title": "Jay",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4850
+   }
+  ]
+ },
+ "UCt5AOHfwAWySdwq81R3c_mA": {
+  "title": "Peyton Vargas",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1740
+   }
+  ]
+ },
+ "UCmudGq3j8E3Z7vVtrUG9M9A": {
+  "title": "BETER FOOTBALL",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8060
+   }
+  ]
+ },
+ "UC7D_hqy2OlL5QxZskkevH5Q": {
+  "title": "STATIX",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2890
+   }
+  ]
+ },
+ "UC_-GV_hOPr6QLj7QXndDsfQ": {
+  "title": "RenderedForNoReason",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4880
+   }
+  ]
+ },
+ "UCahzK1Wgry474uKpbGY8BuA": {
+  "title": "DANTE",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9020
+   }
+  ]
+ },
+ "UCog34oGPYBy9Fw0aMbJc4gA": {
+  "title": "Sports Central Clips",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6690
+   }
+  ]
+ },
+ "UC8nmroy7KLGTM7C58Ly330g": {
+  "title": "MANQUEPIERDA | PERIODISMO",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3680
+   }
+  ]
+ },
+ "UCUFah2rd-q1EKmYD0raXhFg": {
+  "title": "Altus",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7270
+   }
+  ]
+ },
+ "UC27k1s3rgTmHi9YehZ_XKLQ": {
+  "title": "EL RAFO",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4030
+   }
+  ]
+ },
+ "UC0SRzpQJ36d30YfJcow6V6g": {
+  "title": "Khamosh Ankit ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 132
+   }
+  ]
+ },
+ "UCUqi2ZMzOy1_a4-5Wank8Sw": {
+  "title": "𝗇𝗂𝗋𝖺𝗀𝗂🐈‍⬛",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1340
+   }
+  ]
+ },
+ "UCzAE6ORnFslxQW9mxa0ix8Q": {
+  "title": "Pyar Ka Farz",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 347
+   }
+  ]
+ },
+ "UCaRNB5f9NntbYn6FxUryGIQ": {
+  "title": "Chillvids",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 67
+   }
+  ]
+ },
+ "UCaLh-jfm6N-tM2YiRFXlapQ": {
+  "title": "🎧 Shobhraj DJ Mix",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 95
+   }
+  ]
+ },
+ "UCzNYYVhaR9XXsHELRfZfPPQ": {
+  "title": "VO TEY",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 219
+   }
+  ]
+ },
+ "UCkx04WzqQV3LCfIXWaB_4oA": {
+  "title": "Nature Vibes",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3520
+   }
+  ]
+ },
+ "UCKKWmsIohjQoaEr0HK_5-VQ": {
+  "title": "Gym Motivation Music",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7830
+   }
+  ]
+ },
+ "UCjTwrQf8PnTVZWx1I77s9IQ": {
+  "title": "​Life With Sad 01",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 254
+   }
+  ]
+ },
+ "UC26Lq4fsfwF9ugCn8GjuL6w": {
+  "title": "Lost Love ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 147
+   }
+  ]
+ },
+ "UC35hS2X5TwalYQ6DHbwawqQ": {
+  "title": "알프스산맥도날드",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1640
+   }
+  ]
+ },
+ "UCsyghs2fiDpVtICRYEs2_tw": {
+  "title": "Komal & Sumit ( KOMIT )",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 321
+   }
+  ]
+ },
+ "UCH4uc0xNXr8gUf7Ek78ywww": {
+  "title": "Rohan kushwah",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 159
+   }
+  ]
+ },
+ "UCksC-bAXeC2yR236gzTVF6g": {
+  "title": "Hindi old hits songs",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3170
+   }
+  ]
+ },
+ "UC6yxnI-no3mZXvMZdXeBJ9g": {
+  "title": "Sacred Light",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 94
+   }
+  ]
+ },
+ "UCjk2EhnOuLtgABaE2dQmldw": {
+  "title": "Zindagi Ka Pyar ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 128
+   }
+  ]
+ },
+ "UCuOgoY3h2ysZZmdKi2dqK6w": {
+  "title": "Merry Xmas Radio",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1490
+   }
+  ]
+ },
+ "UCWZCOA5sBjHhdcPokozAkVQ": {
+  "title": "Sunil Mashup",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 36
+   }
+  ]
+ },
+ "UC_ToEO-BniSqeLGjUJjmCaQ": {
+  "title": "Top Christmas Pop",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2200
+   }
+  ]
+ },
+ "UCfixwhIE2t7I9I6fNLeOesA": {
+  "title": "୨ৎ 𝓜𝓮𝓵𝓸𝓹𝓱𝓲𝓵𝓮-'-💐",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 629
+   }
+  ]
+ },
+ "UCTpz1kpNGk69p6Jf1BbnEhw": {
+  "title": "ふじこちゃんねる",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 37
+   }
+  ]
+ },
+ "UCqMZe-CIvmJ-wiB2K4Zg52Q": {
+  "title": "Jordan McCrae",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9610
+   }
+  ]
+ },
+ "UC1EJCrUzwUJxsPZ2-bHNUvA": {
+  "title": "Classic Country Christmas",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7190
+   }
+  ]
+ },
+ "UCd-qP0969NKbfiCRc09QU-g": {
+  "title": "Rimi_joy_dance",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8600
+   }
+  ]
+ },
+ "UC7D1b3FuwdoIpljW-4ui3Lg": {
+  "title": "John Nathan's Cat Family",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2920
+   }
+  ]
+ },
+ "UCju0ZyWpHpFEu0bFQYU77XA": {
+  "title": "Infinite LoFi",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5670
+   }
+  ]
+ },
+ "UCXgtefU2khwEmhIYQCKeorA": {
+  "title": "mr lyrics",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 223
+   }
+  ]
+ },
+ "UCB7bQu_7fTPOoYQFynvFEtQ": {
+  "title": "Nurova",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 32
+   }
+  ]
+ },
+ "UC1QXJPsqNbCySg2bnuNgsBA": {
+  "title": "ASIN WAKAKA",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5
+   }
+  ]
+ },
+ "UCxPZ9rAVvdLg1jhq43jkjeA": {
+  "title": "𝓢𝓸𝓷𝓰 𝓓𝓲𝓪𝓻𝓲𝓮𝓼",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 41
+   }
+  ]
+ },
+ "UCMEcHiMYp0LiybQB-OWIiWA": {
+  "title": "Flag Storm Gaming",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 43
+   }
+  ]
+ },
+ "UCahN6GCTpoPIbyAEa9TFkRg": {
+  "title": "FunReveal Facts",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2350
+   }
+  ]
+ },
+ "UCU2lSmtnvdMnm83fs4jPyEg": {
+  "title": "TB Media Music",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 16
+   }
+  ]
+ },
+ "UCmKwiIlBd58EWpYOQmCDQtQ": {
+  "title": "Rajya kolekar",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 175
+   }
+  ]
+ },
+ "UCfILgB6jyKwfHlAYuK5rJZg": {
+  "title": "DREAMY REGGAE MIX",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 898
+   }
+  ]
+ },
+ "UCnouHn7o-wNN153nTQgM8Ww": {
+  "title": "Golden Island Reggae",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 436
+   }
+  ]
+ },
+ "UCuhU7NYYwwFGdV9wqNBynRQ": {
+  "title": "Aura House",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3600
+   }
+  ]
+ },
+ "UC0G2qshmNaDVBOJXNJTyhtQ": {
+  "title": "Tharthoxx yt",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 114
+   }
+  ]
+ },
+ "UCNQjxqTp28axXvoUyp5ZlDg": {
+  "title": "Parinda Pyar Ka",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 73
+   }
+  ]
+ },
+ "UCq6YwqtsFI7ss_dppZQcjIQ": {
+  "title": "AudioMint",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1550
+   }
+  ]
+ },
+ "UC6qOOt-_jerW5DqoUnwS0pQ": {
+  "title": "Top Christmas Songs & Carols",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3270
+   }
+  ]
+ },
+ "UCO1L0gXYdsZpJGGUULP4ddQ": {
+  "title": "Christmas Choir",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9770
+   }
+  ]
+ },
+ "UCBOwSVbhN1p9zhzn-WEsBxQ": {
+  "title": "Wild Festivals",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 369
+   }
+  ]
+ },
+ "UCgqbTbR7Eg6jGMFxlLb3RpQ": {
+  "title": "mayank model maker ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 623
+   }
+  ]
+ },
+ "UCbjLm5nYJYw1cqReqFgz47A": {
+  "title": "HM LO-Fi 2.0",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 95
+   }
+  ]
+ },
+ "UCK54Fwftzta2IRGaQwkSWNg": {
+  "title": "hap",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 270
+   }
+  ]
+ },
+ "UC3AWnU8a0e3WMl4z4Xkxcig": {
+  "title": "Lofivibe",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 231
+   }
+  ]
+ },
+ "UCjsVGnjaogr6fiA1yoj2ugQ": {
+  "title": "Weightless Chords",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 90
+   }
+  ]
+ },
+ "UCjH61Ldinzn2Ez705u_PDSw": {
+  "title": "Sacred Music - Tariq",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4770
+   }
+  ]
+ },
+ "UCb6u4BGwzvQk_6Kb_dipBqg": {
+  "title": "DON NOTTARO",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1530
+   }
+  ]
+ },
+ "UCJPbkCSeD5Y7uMFY32gl1AQ": {
+  "title": "Ehsaas Pyar Ka",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 224
+   }
+  ]
+ },
+ "UCHP3RYTkr_bhGnnOnWfRptw": {
+  "title": "lofi song          ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1370
+   }
+  ]
+ },
+ "UC7Q618z6GPiQsJILlNTnTzQ": {
+  "title": "RATHVA CHORA",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 690
+   }
+  ]
+ },
+ "UCSAvoe2XBc4NJSkClaQH8eQ": {
+  "title": "Rise Beyond ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1780
+   }
+  ]
+ },
+ "UCJ5SgaN48srWRpvwy0N8mLQ": {
+  "title": "Sujal 22",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 116
+   }
+  ]
+ },
+ "UCoOQ4GsIPi_nZgiBBHIlNoA": {
+  "title": "Uncovered Theory",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9310
+   }
+  ]
+ },
+ "UCy-M7xjB4eVfcITbDKvEsCQ": {
+  "title": "PoD CuT",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 474
+   }
+  ]
+ },
+ "UC6-OYz4--gI4RM1POirDO1g": {
+  "title": "Invinsible Steps",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1470
+   }
+  ]
+ },
+ "UCyC1nSR0L9oWf3-Dmq7O88w": {
+  "title": "Alay Than",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 49
+   }
+  ]
+ },
+ "UC68Wkd122duTVDW77XhsTGg": {
+  "title": "Sheriff Mindset",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1630
+   }
+  ]
+ },
+ "UCUvQ6-4AEX8JmAt_-SG1FsA": {
+  "title": "The Lock In",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 312
+   }
+  ]
+ },
+ "UCvIeRfGRIJNbhu1cPUOJQdw": {
+  "title": "Naitik Vishwa 🗿",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 803
+   }
+  ]
+ },
+ "UCOdenXcBM6UmwnZLAUyAF_A": {
+  "title": "DeepTalksy",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1780
+   }
+  ]
+ },
+ "UCs2Mac1SYT6Xj3KhtcX-xpw": {
+  "title": "Kishan V0",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 118
+   }
+  ]
+ },
+ "UCalFxc-rMY2ncx1OFo-kPJw": {
+  "title": "Shadow of the Self",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2110
+   }
+  ]
+ },
+ "UCULzlPpMixoWiW_fPujSYTQ": {
+  "title": "SeTox",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1130
+   }
+  ]
+ },
+ "UCg8RoJGdgvuPUqqUAXWhrpg": {
+  "title": "Econtrify",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6490
+   }
+  ]
+ },
+ "UCoPvbKIFSheG65Kb_hw9SJQ": {
+  "title": "Just Funn",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 240
+   }
+  ]
+ },
+ "UCFputtxQoXVj8VXGXJ9SYOw": {
+  "title": "Krishna pathariya ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 398
+   }
+  ]
+ },
+ "UCtN9Cd6lf_reUBqcMEFea5Q": {
+  "title": "Kamal 07",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 34
+   }
+  ]
+ },
+ "UCQW4-7uo5NsNyYaWjZY7WvA": {
+  "title": "PH CEO OF E FOOTBALL ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 452
+   }
+  ]
+ },
+ "UCqw3_iJThLldfjzP42l8Svw": {
+  "title": "psychologymahu",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 205
+   }
+  ]
+ },
+ "UCYlFPFovneXw4Cu4kVjESHg": {
+  "title": "CoreMind",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 607
+   }
+  ]
+ },
+ "UCrsgAN8tYY6eZzW2AsYmW6A": {
+  "title": "ارح قلبك بالقرآن ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3170
+   }
+  ]
+ },
+ "UCSfBaz6T7V6ZDobKGzz6ukA": {
+  "title": "rexk",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 488
+   }
+  ]
+ },
+ "UCqhXfgnHuA--5H1wz1DJMaQ": {
+  "title": "Jkems motivation plus",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2330
+   }
+  ]
+ },
+ "UC1Qc2-XwDwlMnz6em8XEzyA": {
+  "title": "Warrioxn",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 327
+   }
+  ]
+ },
+ "UCrcAydqv36amW-Iq2Ku08fg": {
+  "title": "MASTI KHOR 🤣🤣",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 117
+   }
+  ]
+ },
+ "UCKTAwKQmv9BCCq-VDoDtD1Q": {
+  "title": "jeetFx",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 249
+   }
+  ]
+ },
+ "UCIfSh7PrPRwsutIfM4LyRrw": {
+  "title": "lesson with shubh",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 262
+   }
+  ]
+ },
+ "UCnrm_ei6eTbKh65bEKveBtg": {
+  "title": "BINCANG PERSIB",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9360
+   }
+  ]
+ },
+ "UC8xRreMhgDEnR2BrINiWhDw": {
+  "title": "DoubleCoverageMedia",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 390
+   }
+  ]
+ },
+ "UC1gvI1efE1fMK_ZtAzuq7Lw": {
+  "title": "MOTIVP4RISE",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 487
+   }
+  ]
+ },
+ "UCvqRc2QqjQu_gPxcLSHmBNw": {
+  "title": "Aman Rana",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3510
+   }
+  ]
+ },
+ "UCB-dDHmBvfmhVP1O1h0Np7Q": {
+  "title": "Storyline",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1230
+   }
+  ]
+ },
+ "UCmDVyfqusY45_HGwF6oDfuw": {
+  "title": "Talita Pontes",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1410
+   }
+  ]
+ },
+ "UCZBPxHdR54BlnGvuank8Qcw": {
+  "title": "Penta Originals",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2060
+   }
+  ]
+ },
+ "UCmAPf6ccffdYSOqazApDEHQ": {
+  "title": "stoicX ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 564
+   }
+  ]
+ },
+ "UCq7Wf66Rp7DooyGSGhN8ccg": {
+  "title": "Ck Roy",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4000
+   }
+  ]
+ },
+ "UCvjkl1yKfUI-cio40p7a-WQ": {
+  "title": "GO Crazy Brothers!!",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7540
+   }
+  ]
+ },
+ "UCOpetSTl3mI-S2ZnxX6nEOQ": {
+  "title": "CyberCode 3D",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 165
+   }
+  ]
+ },
+ "UCu3O-eiE7eV1gllURktwOxQ": {
+  "title": "-°ɴᴀᴀ 🩰",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2510
+   }
+  ]
+ },
+ "UCbmpVE9SJMwRtIZyBp8DNYA": {
+  "title": "FaktaUnikBumi",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 530
+   }
+  ]
+ },
+ "UC1FHRR5tN46DjOIzCLg9Gpw": {
+  "title": "Better Everyday_055",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3470
+   }
+  ]
+ },
+ "UCc-7rUtqfe7yoiZQWxFnkyw": {
+  "title": "Madhu ruban",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4710
+   }
+  ]
+ },
+ "UCiIsyssPoFxQ0Fi0fcodQYA": {
+  "title": "NEFFEX01",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2190
+   }
+  ]
+ },
+ "UC1QDvXds0TuF4Lm_8qyJWjg": {
+  "title": "Dating shating",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 22
+   }
+  ]
+ },
+ "UCFd4WpgWXvoAAyzW6jQ0aZg": {
+  "title": "Apogee",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 35
+   }
+  ]
+ },
+ "UCybm7hr8ZDrqIVXlTz2tW5Q": {
+  "title": "Karan Singh ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5020
+   }
+  ]
+ },
+ "UCWXuqmwNwPMehw0klqYBj6g": {
+  "title": "NØXEN 亗",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 292
+   }
+  ]
+ },
+ "UCAcMDvNa5Ez2TMlv1RXwdzQ": {
+  "title": "OSS Vault",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 346
+   }
+  ]
+ },
+ "UCsSSr-oXSuXV9Ki3NvgyoLg": {
+  "title": "StarStoryLab",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 656
+   }
+  ]
+ },
+ "UCzpzQgBbJaLLKxjp5NiwwxQ": {
+  "title": "Arc Signal",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2
+   }
+  ]
+ },
+ "UCCKwnYKDySlXZRvsIgme7dQ": {
+  "title": "life wanderer",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 467
+   }
+  ]
+ },
+ "UCsUmiDsQaORtxgR0gIW81EQ": {
+  "title": "TheLimbicLogic",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 603
+   }
+  ]
+ },
+ "UCUsXQY6Vcb-7Js12iDFt3IA": {
+  "title": "Komadi",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 194
+   }
+  ]
+ },
+ "UC6piohbJa1mlYFGmdCYXo4w": {
+  "title": "ZoyaTalkz",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4100
+   }
+  ]
+ },
+ "UCPkpAk8UfiTclPf76Y8nnIA": {
+  "title": "ItssShaibrieee",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 430
+   }
+  ]
+ },
+ "UC3zQhlYSz_ETaq9yTQeyzxQ": {
+  "title": "Femindora",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 375
+   }
+  ]
+ },
+ "UCtP9uj5s6Cp3BEsbTI-nBgw": {
+  "title": "Hendrik Official ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1180
+   }
+  ]
+ },
+ "UCHOfKLFj3jhhf7YpT-S9BXQ": {
+  "title": "Rosa Life Daily",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 506
+   }
+  ]
+ },
+ "UC7E89QhY4Yl7WifZrHJlofg": {
+  "title": "Veronika Lukyanenko",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2540
+   }
+  ]
+ },
+ "UCRRvmos-FyABk-mZDq8SGdQ": {
+  "title": "Fit Dil Se",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 491
+   }
+  ]
+ },
+ "UCmrVxhCnsVCe62bbS9Z2_CQ": {
+  "title": "Savage Studio",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 39
+   }
+  ]
+ },
+ "UCJi7Fb03ZpfAsIcT7GAzN7A": {
+  "title": "Love Without Filters.",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 55
+   }
+  ]
+ },
+ "UCQva6f0qe9hg_32kjAfQT6Q": {
+  "title": "Queen Vlogs",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 375
+   }
+  ]
+ },
+ "UCpU7NDYQ4oWpdGlOGJNEttA": {
+  "title": "Nitesh Asiwal",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2260
+   }
+  ]
+ },
+ "UCOevAl5DMl3b-gK4fpMsiXA": {
+  "title": "ImGlued2it",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 58
+   }
+  ]
+ },
+ "UCAAcV_tIjBnIotjqAiydQuA": {
+  "title": "Clippinho",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5530
+   }
+  ]
+ },
+ "UCTEawo8KJ4_PrmDcjTZV4mA": {
+  "title": "Clipswala Tamil",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 778
+   }
+  ]
+ },
+ "UCxB9M2qn0xrU37i2wiiAH0Q": {
+  "title": "𝗦𝘆_𝗲𝗱𝗶𝘇_𝗼𝟮",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3430
+   }
+  ]
+ },
+ "UCMi52rpRlGS8q_bY3rkkgyg": {
+  "title": "Relationship Journey",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 12
+   }
+  ]
+ },
+ "UCYKQYr4H82N2c7BlIbcr2mw": {
+  "title": "Theodore Rex III",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 582
+   }
+  ]
+ },
+ "UCqh4SVlklU60lUMiVe3u40w": {
+  "title": "Nina Rose | Love Stories 🌹",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 10000
+   }
+  ]
+ },
+ "UCVL2QquVEsTNDU5dghm_suw": {
+  "title": "SukhRani-Asthana 24",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 608
+   }
+  ]
+ },
+ "UCAc_J5Y23HmgBh307-5_AFg": {
+  "title": "Pessi Plot",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 273
+   }
+  ]
+ },
+ "UCZ5RUBHqvfKscMeIy5m8bTg": {
+  "title": "Crime Tells",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2050
+   }
+  ]
+ },
+ "UCnuGYC_mNVCy0G5QJ_mAGEg": {
+  "title": "Liyakirsan",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5040
+   }
+  ]
+ },
+ "UC7wWd46kO6MHeUaPiK6rGoQ": {
+  "title": "NeelamAjit",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 825
+   }
+  ]
+ },
+ "UC9byKFuffbxeG9gTIqNltBg": {
+  "title": "Guiding way",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1900
+   }
+  ]
+ },
+ "UCKpaMvMhv4T7awGRQgx1Jwg": {
+  "title": "Asif.shorts01",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1530
+   }
+  ]
+ },
+ "UCiwyTDsHsq3hkdb2laAfrIg": {
+  "title": "lucky to sardaaga ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 456
+   }
+  ]
+ },
+ "UCoFa94HlJKCkUA0tCbxWJjA": {
+  "title": "Hushrap",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2860
+   }
+  ]
+ },
+ "UCm2-BcSdF-fAX5q49W5ERpQ": {
+  "title": "mr.mohibur01",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2040
+   }
+  ]
+ },
+ "UC6TA2nvxIGL-xhGI1voHalg": {
+  "title": "FYI – Films You'll Idolize",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2470
+   }
+  ]
+ },
+ "UC81zcfEC8FcOtFbvDQGYFXg": {
+  "title": "PUBLIC REVIEW COURT",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1090
+   }
+  ]
+ },
+ "UCPyQOpi6KBBPhVpNeD51MdQ": {
+  "title": "🥋TKD Pulse🥋",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8410
+   }
+  ]
+ },
+ "UC6zaINoT5GosrCZJcfRMX3g": {
+  "title": "Hale",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 547
+   }
+  ]
+ },
+ "UCYjjwfFe-7iwjybg0gmuQiw": {
+  "title": "MoviXplain Official",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2400
+   }
+  ]
+ },
+ "UC758R8ZMVXc940dSWaQc-wg": {
+  "title": "SHADOWS OF CRIME",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2750
+   }
+  ]
+ },
+ "UCkolnAnpjTjWspbQYrMyXSA": {
+  "title": "Kitna Kamaya ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 922
+   }
+  ]
+ },
+ "UC0bKZkWAgfp7DiU7mbTBCIA": {
+  "title": "PardePeReview",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 56
+   }
+  ]
+ },
+ "UCNiO184zubImK64nUqt6EtA": {
+  "title": "Abima😻",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1690
+   }
+  ]
+ },
+ "UCcBSibxo8MB0lYuSL9fvlrw": {
+  "title": "Darko Attack FF",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4120
+   }
+  ]
+ },
+ "UCA0M-Qr3XRluUpSqM4WMigA": {
+  "title": "Solvex ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 796
+   }
+  ]
+ },
+ "UCUxgVpgkNNjm1AdWQvLg1iQ": {
+  "title": "Smith Alley",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1600
+   }
+  ]
+ },
+ "UCsrXQ-kwFbxG8KweX__KFhw": {
+  "title": "mk 1234",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2870
+   }
+  ]
+ },
+ "UCD7gfyLvYBiowjUjsScFJZA": {
+  "title": "POPCORN SCREEN ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1540
+   }
+  ]
+ },
+ "UC1UrpgoNEIBktovfbBsgN-g": {
+  "title": "𝐄𝐡 𝐇𝐭𝐚𝐫",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 975
+   }
+  ]
+ },
+ "UCF6IXE-rLp6s5ZVN4XoUOpw": {
+  "title": "Abbasify",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8750
+   }
+  ]
+ },
+ "UCYHlz8RhkldbA2HT1DlOItA": {
+  "title": "ClimaxShorts",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 137
+   }
+  ]
+ },
+ "UCpCFz006WHJGOHTl9QEJFow": {
+  "title": "FoxExplains",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 177
+   }
+  ]
+ },
+ "UC3Or3DDdUiw6gFobvdrYxhQ": {
+  "title": "Arvind Fact Lab",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7150
+   }
+  ]
+ },
+ "UCAmPfNwH1L8YeGBV7pqZfaA": {
+  "title": "unscary recap",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2850
+   }
+  ]
+ },
+ "UC-hlPvSoNa2ww4wToo2fcxg": {
+  "title": "Movie Samjha Do",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2960
+   }
+  ]
+ },
+ "UCFSqejE3FGqCDEoDlt8PsFg": {
+  "title": "Fun Toys Video",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 940
+   }
+  ]
+ },
+ "UCtVSxt6N5gMSXBAyDTMsX9w": {
+  "title": "Glimpse of India with Priyanka",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1810
+   }
+  ]
+ },
+ "UCLeKIYuvCVde3i6Z5LVjyvQ": {
+  "title": "film junction Hindi",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 270
+   }
+  ]
+ },
+ "UC3mHSk_z0uRBDoelDcclG5w": {
+  "title": "Cinema Ka Raaz",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3020
+   }
+  ]
+ },
+ "UClCaoU0DeA8PRRs1eU9b75w": {
+  "title": "SMART CINEMA US",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 21
+   }
+  ]
+ },
+ "UCsbiZqfCMxd8CPqMv0sC9Vg": {
+  "title": "Annie THE Dazai hater",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1100
+   }
+  ]
+ },
+ "UC6aGCA0EshZ2I1_U2AxGQDw": {
+  "title": "Sharpvibe Edits",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 753
+   }
+  ]
+ },
+ "UCQjPBCLIkyJUU3yivXmVpBw": {
+  "title": "Hemant Kitlania",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1960
+   }
+  ]
+ },
+ "UCcjZo0LBjb9CRFDGHxgHG7Q": {
+  "title": "Detective Time",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2990
+   }
+  ]
+ },
+ "UCR2SgplwivTpnCGbINOEBUQ": {
+  "title": "Moviemitrapankaj",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 314
+   }
+  ]
+ },
+ "UCbbnXWjIxGKIWwDoOaohh-g": {
+  "title": "Heiner Movie",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3930
+   }
+  ]
+ },
+ "UClL2bGY7NYvBT9a1J3J7iVQ": {
+  "title": "Movies Babaie",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 692
+   }
+  ]
+ },
+ "UCzo5z10GvnzHaKK07wh_RYQ": {
+  "title": "Kopiz",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 300
+   }
+  ]
+ },
+ "UCxx0nhxUWfGF-048q5xAFJw": {
+  "title": "Agla Kadam",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 614
+   }
+  ]
+ },
+ "UCdXUsUfN-95IKa6Ta593jcg": {
+  "title": "Khalilah Hudson",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1430
+   }
+  ]
+ },
+ "UC5p2a0VZ-bJW39QChqovK5A": {
+  "title": "Veltrix Movies",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 209
+   }
+  ]
+ },
+ "UC2GVgkypXdLrCGv1--RJCCw": {
+  "title": "The Loopinio - Keep the Good Stuff Rolling",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 698
+   }
+  ]
+ },
+ "UCxrybhqCPA1BP1Aklbcg5Hg": {
+  "title": "Movie Reviews_55",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2140
+   }
+  ]
+ },
+ "UChsVDUGjP9BqfyiHFCdAxFQ": {
+  "title": "심심한편",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3050
+   }
+  ]
+ },
+ "UC8w-kHMzaeQNKCoa6Jmy-xA": {
+  "title": "IPPY",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4070
+   }
+  ]
+ },
+ "UCgmsO9O0kn7AZgbUUN6FT6g": {
+  "title": "yan",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 124
+   }
+  ]
+ },
+ "UCjOKfvyAVLcQ5Vail3rhSlw": {
+  "title": "Indian comedy ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8790
+   }
+  ]
+ },
+ "UC5Er8IGAALSXAq5rlnnjkzg": {
+  "title": "IQ Fact",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8260
+   }
+  ]
+ },
+ "UCp4zybd4sFy7hbxaQ42V2Mg": {
+  "title": "GrowVid Inspirations",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4950
+   }
+  ]
+ },
+ "UClHvR0RMFUyIGnVBfOEb86A": {
+  "title": "Ali Word",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 408
+   }
+  ]
+ },
+ "UCAwy05C4k6VroShfoc_RSXQ": {
+  "title": "Umesh Thakur",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2540
+   }
+  ]
+ },
+ "UCEVh_AoGI_wJK-3XvlH8cYQ": {
+  "title": "AmandaB",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3090
+   }
+  ]
+ },
+ "UCAPLbnL4VlFKL6zF1G81ong": {
+  "title": "555 Bike",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1130
+   }
+  ]
+ },
+ "UCqH9j-5oCty_xe1y-9y84OA": {
+  "title": "Смех и грех",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7600
+   }
+  ]
+ },
+ "UC52gI3GR3ZvRPCbZMz_Np5g": {
+  "title": "Melon Shorts",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 7700
+   }
+  ]
+ },
+ "UCVeJfytTBzxNP6tnok_hU1w": {
+  "title": "funka AYAN",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1710
+   }
+  ]
+ },
+ "UCu5gxJsFuU0rbzXT4fFB5rQ": {
+  "title": "500 millions ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2960
+   }
+  ]
+ },
+ "UClAcgSQVQnAHtjzNe8QgdVA": {
+  "title": "Utkarsh Arya",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6520
+   }
+  ]
+ },
+ "UCh7Jqv1BRh5eLcLuljerBKg": {
+  "title": "Tierasaur",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1590
+   }
+  ]
+ },
+ "UC7TWwzUaAzx2AMU6-kyOHZg": {
+  "title": "Real Talks Hub",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4760
+   }
+  ]
+ },
+ "UC0NQ2VSIflTJjLFHXVD5KfQ": {
+  "title": "漫讀長篇集",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 277
+   }
+  ]
+ },
+ "UCi6av2Lkpk5hoPWLHmWv9xw": {
+  "title": "Vivek Vinni",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 743
+   }
+  ]
+ },
+ "UCevREiqPwv11oExgwMQE36w": {
+  "title": "BihariBabu2",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 865
+   }
+  ]
+ },
+ "UCzTxNl1vrTtdXxux7S0QeGA": {
+  "title": "MaXiGaminG",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1240
+   }
+  ]
+ },
+ "UCgTwyPp7D3jPICnn6x-Dm0w": {
+  "title": "HZ_Power",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6380
+   }
+  ]
+ },
+ "UCQc1LvVQgJmgZWFX-KGBnBg": {
+  "title": "Slade Landscapes",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5450
+   }
+  ]
+ },
+ "UCbG_cLmga0eIU7JZ2KIKNRQ": {
+  "title": "funny goroh",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3600
+   }
+  ]
+ },
+ "UCUlZIPL2XpF4XGtR0jOYNaQ": {
+  "title": "FrostRex_TY",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1900
+   }
+  ]
+ },
+ "UCjnJ15fZwo0OjbQTW0VAOyw": {
+  "title": "Nishu_prajapati",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 8370
+   }
+  ]
+ },
+ "UCq5x78W3TRHiFTP5hwFJ6Xg": {
+  "title": "BAKHTI_DIVINE",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 2440
+   }
+  ]
+ },
+ "UCoZVX9SX82RpOeT90aTvtKw": {
+  "title": "Mahaimanoor",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1770
+   }
+  ]
+ },
+ "UCtk0RSTd6xva3UeUvU6zNjA": {
+  "title": "🧡Ekie_3💚",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3400
+   }
+  ]
+ },
+ "UCWa788eGWnfAJaUO58Pa4jw": {
+  "title": "Nilaya Kumar",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 999
+   }
+  ]
+ },
+ "UCYLH1dudY0_LW_ax-_z27zg": {
+  "title": "CK editor • 20M Views • 5 hours ago...............",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4580
+   }
+  ]
+ },
+ "UCrWb1DwG-wC10yfFit_cYgw": {
+  "title": "TBC News",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 1800
+   }
+  ]
+ },
+ "UC8tDYUnIMyVLTFtRGa6DTxQ": {
+  "title": "Nisha Malviya",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 4040
+   }
+  ]
+ },
+ "UCPGzJfISoTEJK3RbLoNutGQ": {
+  "title": "Umran life",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3400
+   }
+  ]
+ },
+ "UCEghvXgtHiWcCtUdvAvf5EA": {
+  "title": "AH SHORTS ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 5020
+   }
+  ]
+ },
+ "UC-A1vKfhxmTPu53R8cdT8nA": {
+  "title": "GummyGia",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3680
+   }
+  ]
+ },
+ "UC_RuuQRlvwr1JQ58s5PyY3Q": {
+  "title": "Pooja ",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 9120
+   }
+  ]
+ },
+ "UC5o84WUgUf_CxjLCQg-brrg": {
+  "title": "DHANVIKIMASTI",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 3810
+   }
+  ]
+ },
+ "UCAGCNiOHWF5x6pZhgfku8jw": {
+  "title": "Amrul Skills Master",
+  "snapshots": [
+   {
+    "date": "2026-12-08",
+    "subs": 6210
    }
   ]
  }
